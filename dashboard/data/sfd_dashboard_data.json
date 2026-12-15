@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-11-20T15:12:50.775576+09:00",
-    "generated_at_kst": "2026-11-20 15:12 KST",
-    "run_id": "222",
+    "generated_at": "2026-12-16T03:51:22.203342+09:00",
+    "generated_at_kst": "2026-12-16 03:51 KST",
+    "run_id": "239",
     "pipeline_version": "yml_v10.6_agg_v4.1.2_waist_v1.0",
-    "data_date": "2026-11-20"
+    "data_date": "2026-12-16"
   },
   "macro": {
     "kospi": null,
